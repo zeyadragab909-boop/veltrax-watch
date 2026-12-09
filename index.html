@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>VELTRAX — Time, Redefined.</title>
+<meta name="description" content="VELTRAX. Precision engineered for those who move beyond ordinary.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,340;9..144,400;9..144,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== PRELOADER ===== -->
+<div class="preloader" id="preloader">
+  <div class="preloader__mark">
+    <svg viewBox="0 0 100 60" class="preloader__glyph"><path d="M50 4 L62 22 L74 4 M50 4 L38 22 L26 4 M26 4 L50 56 L74 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+  </div>
+  <div class="preloader__bar"><span id="preloader-fill"></span></div>
+</div>
+
+<!-- ===== CUSTOM CURSOR ===== -->
+<div class="cursor" id="cursor">
+  <span class="cursor__dot"></span>
+  <span class="cursor__ring"></span>
+  <span class="cursor__label" id="cursor-label"></span>
+</div>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <a href="#hero" class="nav__logo" aria-label="VELTRAX Home">
+    <img src="assets/veltrax-logo.png" width="1329" height="950" alt="VELTRAX" />
+  </a>
+  <nav class="nav__links">
+    <a href="#collection" data-hover>COLLECTION</a>
+    <a href="#craftsmanship" data-hover>CRAFTSMANSHIP</a>
+    <a href="#movement" data-hover>MOVEMENT</a>
+    <a href="#materials" data-hover>MATERIALS</a>
+    <a href="#discover" class="nav__cta" data-hover>DISCOVER</a>
+  </nav>
+  <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#collection">Collection</a>
+  <a href="#craftsmanship">Craftsmanship</a>
+  <a href="#movement">Movement</a>
+  <a href="#materials">Materials</a>
+  <a href="#discover">Discover</a>
+  <div class="mobile-menu__foot">VELTRAX — TIME, REDEFINED.</div>
+</div>
+
+<main id="smooth-wrapper">
+<div id="smooth-content">
+
+  <!-- ===== 01 HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__video-wrap">
+      <video class="hero__video" id="hero-video" poster="assets/hero-poster.jpg" autoplay muted loop playsinline>
+        <source src="assets/hero.mp4" type="video/mp4">
+      </video>
+      <div class="hero__overlay"></div>
+      <div class="hero__vignette"></div>
+      <div class="hero__glow"></div>
+    </div>
+
+    <div class="hero__content">
+      <h1 class="hero__title">
+        <span class="mask"><span class="line">TIME,</span></span>
+        <span class="mask"><span class="line">REDEFINED.</span></span>
+      </h1>
+      <p class="hero__sub reveal-up">Precision engineered for those who move beyond ordinary.</p>
+      <a href="#reveal" class="btn btn--ghost reveal-up" data-hover data-magnetic>
+        <span>DISCOVER THE WATCH</span>
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1 6H17M17 6L12 1M17 6L12 11" stroke="currentColor" stroke-width="1.3"/></svg>
+      </a>
+    </div>
+
+    <div class="hero__scroll">
+      <span>SCROLL TO EXPLORE</span>
+      <div class="hero__scroll-line"><i></i></div>
+    </div>
+  </section>
+
+  <!-- ===== 02 BRAND STATEMENT ===== -->
+  <section class="statement" id="statement">
+    <div class="statement__inner">
+      <p class="statement__line" data-line>NOT JUST A WATCH.</p>
+      <p class="statement__line statement__line--accent" data-line>A MACHINE OF PRECISION.</p>
+    </div>
+  </section>
+
+  <!-- ===== 03 WATCH REVEAL ===== -->
+  <section class="reveal" id="reveal">
+    <div class="reveal__bg"></div>
+    <div class="reveal__eyebrow">
+      <span>03</span>
+      <p>Product Presentation</p>
+    </div>
+    <div class="reveal__stage">
+      <img src="assets/veltrax-06.jpg" width="736" height="1062" alt="VELTRAX skeleton chronograph" class="reveal__watch" id="reveal-watch">
+
+      <div class="tag tag--01" data-tag>
+        <span class="tag__dot"></span>
+        <span class="tag__text">PRECISION ENGINEERING</span>
+        <svg class="tag__line" viewBox="0 0 120 2"><line x1="0" y1="1" x2="120" y2="1"/></svg>
+      </div>
+      <div class="tag tag--02" data-tag>
+        <span class="tag__dot"></span>
+        <span class="tag__text">ADVANCED MATERIALS</span>
+        <svg class="tag__line" viewBox="0 0 120 2"><line x1="0" y1="1" x2="120" y2="1"/></svg>
+      </div>
+      <div class="tag tag--03" data-tag>
+        <span class="tag__dot"></span>
+        <span class="tag__text">SKELETONIZED DESIGN</span>
+        <svg class="tag__line" viewBox="0 0 120 2"><line x1="0" y1="1" x2="120" y2="1"/></svg>
+      </div>
+      <div class="tag tag--04" data-tag>
+        <span class="tag__dot"></span>
+        <span class="tag__text">MECHANICAL PERFORMANCE</span>
+        <svg class="tag__line" viewBox="0 0 120 2"><line x1="0" y1="1" x2="120" y2="1"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 04 MATERIALS ===== -->
+  <section class="materials" id="materials">
+    <div class="materials__head">
+      <h2 class="split-title">BUILT FROM<br>THE UNEXPECTED.</h2>
+      <p class="materials__sub">Material. Form. Precision.</p>
+    </div>
+
+    <div class="materials__track" id="materials-track">
+      <div class="materials__panel materials__panel--text">
+        <span class="materials__index">I.</span>
+        <h3>Aerospace-grade construction</h3>
+        <p>Every surface is shaped with an engineer's discipline — dense, cold to the touch, built to outlast trend.</p>
+      </div>
+      <figure class="materials__panel materials__img-wrap">
+        <img src="assets/veltrax-04.jpg" width="1200" height="1799" alt="VELTRAX case detail" class="materials__img">
+      </figure>
+      <figure class="materials__panel materials__img-wrap materials__img-wrap--tall">
+        <img src="assets/veltrax-07.jpg" width="736" height="1308" alt="VELTRAX case texture" class="materials__img">
+      </figure>
+      <div class="materials__panel materials__panel--text">
+        <span class="materials__index">II.</span>
+        <h3>Depth through darkness</h3>
+        <p>Layered finishes catch light only when you look for it — subdued, deliberate, never loud.</p>
+      </div>
+      <figure class="materials__panel materials__img-wrap">
+        <img src="assets/veltrax-10.jpg" width="736" height="1104" alt="VELTRAX matte finish" class="materials__img">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 05 MOVEMENT ===== -->
+  <section class="movement" id="movement">
+    <div class="movement__media">
+      <img src="assets/veltrax-07.jpg" width="736" height="1308" alt="VELTRAX movement detail" class="movement__img" id="movement-img">
+      <div class="movement__lines" id="movement-lines">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" class="movement__svg">
+          <circle cx="50" cy="46" r="18" class="m-circle" />
+          <circle cx="50" cy="46" r="30" class="m-circle m-circle--soft" />
+          <line x1="50" y1="46" x2="82" y2="20" class="m-line" />
+          <line x1="50" y1="46" x2="10" y2="66" class="m-line" />
+          <line x1="50" y1="46" x2="66" y2="86" class="m-line" />
+        </svg>
+      </div>
+    </div>
+    <div class="movement__content">
+      <span class="eyebrow">05 — Movement</span>
+      <h2 class="split-title">THE HEART<br>WITHIN.</h2>
+      <p class="movement__sub">Every detail exists for a reason.</p>
+      <ul class="movement__list">
+        <li data-mv><span>01</span>Hand-finished bridges</li>
+        <li data-mv><span>02</span>Exposed gear train</li>
+        <li data-mv><span>03</span>Jeweled pivot points</li>
+        <li data-mv><span>04</span>Balanced oscillation</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 06 SEE EVERY ANGLE ===== -->
+  <section class="angle" id="angle">
+    <div class="angle__glow" id="angle-glow"></div>
+    <span class="eyebrow eyebrow--center">06 — Perspective</span>
+    <h2 class="split-title angle__title">SEE EVERY ANGLE.</h2>
+    <div class="angle__stage" id="angle-stage">
+      <img src="assets/veltrax-05.jpg" width="1024" height="1536" alt="VELTRAX from every angle" class="angle__img" id="angle-img">
+    </div>
+    <p class="angle__hint">Move to explore</p>
+  </section>
+
+  <!-- ===== 07 COLLECTION ===== -->
+  <section class="collection" id="collection">
+    <div class="collection__head">
+      <span class="eyebrow">07 — The Collection</span>
+      <h2 class="split-title">FIVE FORMS.<br>ONE PHILOSOPHY.</h2>
+    </div>
+
+    <div class="collection__rail" id="collection-rail">
+      <div class="collection__track" id="collection-track">
+
+        <article class="piece piece--lg" data-hover data-piece>
+          <div class="piece__frame"><img src="assets/veltrax-06.jpg" width="736" height="1062" alt="VELTRAX 01"></div>
+          <div class="piece__meta"><h3>VELTRAX 01</h3><span>Skeleton · Rose Gold</span></div>
+        </article>
+
+        <article class="piece" data-hover data-piece>
+          <div class="piece__frame"><img src="assets/veltrax-05.jpg" width="1024" height="1536" alt="VELTRAX 02"></div>
+          <div class="piece__meta"><h3>VELTRAX 02</h3><span>Minimalist · Gunmetal</span></div>
+        </article>
+
+        <article class="piece piece--lg" data-hover data-piece>
+          <div class="piece__frame"><img src="assets/veltrax-07.jpg" width="736" height="1308" alt="VELTRAX 03"></div>
+          <div class="piece__meta"><h3>VELTRAX 03</h3><span>Skeleton · Onyx</span></div>
+        </article>
+
+        <article class="piece" data-hover data-piece>
+          <div class="piece__frame"><img src="assets/veltrax-04.jpg" width="1200" height="1799" alt="VELTRAX 04"></div>
+          <div class="piece__meta"><h3>VELTRAX 04</h3><span>Chronograph · Slate</span></div>
+        </article>
+
+        <article class="piece piece--lg" data-hover data-piece>
+          <div class="piece__frame"><img src="assets/veltrax-10.jpg" width="736" height="1104" alt="VELTRAX 05"></div>
+          <div class="piece__meta"><h3>VELTRAX 05</h3><span>Matte · Black Steel</span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 08 SPECIFICATIONS ===== -->
+  <section class="specs" id="craftsmanship">
+    <span class="eyebrow eyebrow--center">08 — Specification</span>
+    <h2 class="split-title specs__title">FORM MEETS FUNCTION.</h2>
+
+    <div class="specs__grid">
+      <div class="spec" data-spec>
+        <span class="spec__num">01</span>
+        <h3>CASE</h3>
+        <p>Precision-machined, multi-layer construction finished by hand.</p>
+      </div>
+      <div class="spec" data-spec>
+        <span class="spec__num">02</span>
+        <h3>MOVEMENT</h3>
+        <p>Fully skeletonized mechanical architecture, visible in motion.</p>
+      </div>
+      <div class="spec" data-spec>
+        <span class="spec__num">03</span>
+        <h3>DESIGN</h3>
+        <p>Sharp geometry balanced against soft, considered light.</p>
+      </div>
+      <div class="spec" data-spec>
+        <span class="spec__num">04</span>
+        <h3>FINISH</h3>
+        <p>Layered matte and polished surfaces, applied in sequence.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 09 LIFESTYLE ===== -->
+  <section class="lifestyle" id="lifestyle">
+    <div class="lifestyle__img-wrap">
+      <img src="assets/veltrax-10.jpg" width="736" height="1104" alt="VELTRAX lifestyle" class="lifestyle__img" id="lifestyle-img">
+    </div>
+    <div class="lifestyle__overlay"></div>
+    <div class="lifestyle__content">
+      <h2 class="split-title">MADE TO<br>BE SEEN.</h2>
+      <p>Designed for presence. Engineered for precision.</p>
+    </div>
+  </section>
+
+  <!-- ===== 10 FINAL REVEAL ===== -->
+  <section class="finale" id="discover">
+    <div class="finale__glow"></div>
+    <div class="finale__stage">
+      <img src="assets/veltrax-05.jpg" width="1024" height="1536" alt="VELTRAX final reveal" class="finale__img" id="finale-img">
+    </div>
+    <div class="finale__text">
+      <h2 class="finale__title">
+        <span class="mask"><span class="line">PRECISION HAS</span></span>
+        <span class="mask"><span class="line">A NEW FORM.</span></span>
+      </h2>
+      <p class="finale__tagline">TIME, REDEFINED.</p>
+      <a href="#collection" class="btn btn--solid" data-hover data-magnetic>
+        <span>DISCOVER THE COLLECTION</span>
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1 6H17M17 6L12 1M17 6L12 11" stroke="currentColor" stroke-width="1.3"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== 11 FOOTER ===== -->
+  <footer class="footer" id="contact">
+    <div class="footer__line" id="footer-line"></div>
+    <div class="footer__top">
+      <img src="assets/veltrax-logo.png" width="1329" height="950" alt="VELTRAX" class="footer__logo">
+      <p class="footer__tag">TIME, REDEFINED.</p>
+    </div>
+    <nav class="footer__links">
+      <a href="#collection" data-hover>COLLECTION</a>
+      <a href="#craftsmanship" data-hover>CRAFTSMANSHIP</a>
+      <a href="#movement" data-hover>MOVEMENT</a>
+      <a href="#materials" data-hover>MATERIALS</a>
+      <a href="#contact" data-hover>CONTACT</a>
+    </nav>
+    <p class="footer__copy">© 2026 VELTRAX. ALL RIGHTS RESERVED.</p>
+  </footer>
+
+</div>
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
